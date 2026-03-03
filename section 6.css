@@ -1,0 +1,330 @@
+/* =============================================
+   SECTION 6 — HOW TO JOIN
+   ============================================= */
+
+   .howtojoin {
+    font-family: var(--font);
+    background: linear-gradient(180deg, var(--white) 0%, #f8f9ff 50%, var(--white) 100%);
+    padding: 80px 0;
+    overflow: hidden;
+  }
+  
+  /* =============================================
+     CONTAINER
+     ============================================= */
+  
+  .howtojoin__container {
+    max-width: 760px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+  }
+  
+  /* =============================================
+     HEADER
+     ============================================= */
+  
+  .howtojoin__header {
+    text-align: center;
+  }
+  
+  .howtojoin__label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(44, 56, 146, 0.08);
+    border: 1.5px solid rgba(44, 56, 146, 0.18);
+    color: var(--navy);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    padding: 5px 13px;
+    border-radius: 100px;
+    margin-bottom: 16px;
+  }
+  
+  .howtojoin__label i { font-size: 0.78rem; }
+  
+  .howtojoin__title {
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+    font-weight: 900;
+    color: var(--navy-dark);
+    line-height: 1.2;
+    margin: 0;
+  }
+  
+  .howtojoin__title span { color: var(--orange); }
+  
+  /* =============================================
+     STEPS
+     ============================================= */
+  
+  .howtojoin__steps {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  
+  /* Single step row */
+  .howtojoin__step {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  
+  /* Left: number + vertical line */
+  .howtojoin__step-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    padding-top: 4px;
+  }
+  
+  .howtojoin__num {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--navy-dark);
+    color: var(--white);
+    font-family: var(--font);
+    font-size: 0.8rem;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 14px rgba(44, 56, 146, 0.25);
+    position: relative;
+    z-index: 1;
+  }
+  
+  .howtojoin__line {
+    width: 2px;
+    flex: 1;
+    min-height: 32px;
+    background: linear-gradient(to bottom, var(--navy-dark), rgba(44, 56, 146, 0.15));
+    margin-top: 4px;
+    margin-bottom: 4px;
+  }
+  
+  /* Arrow between steps */
+  .howtojoin__arrow {
+    display: flex;
+    justify-content: center;
+    padding-left: 22px;
+    margin: -4px 0;
+  }
+  
+  .howtojoin__arrow i {
+    font-size: 0.85rem;
+    color: var(--orange);
+    animation: bounceDown 1.5s ease-in-out infinite;
+  }
+  
+  /* Step card */
+  .howtojoin__step-card {
+    flex: 1;
+    background: var(--off-white, #f7f8ff);
+    border: 1.5px solid #e8eaf6;
+    border-radius: 18px;
+    padding: 22px 24px;
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    margin-bottom: 8px;
+    transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+  }
+  
+  .howtojoin__step-card:hover {
+    border-color: var(--orange);
+    box-shadow: 0 6px 20px rgba(246, 135, 18, 0.1);
+    transform: translateX(4px);
+  }
+  
+  /* Last card — accent */
+  .howtojoin__step-card--last {
+    background: linear-gradient(135deg, rgba(44, 56, 146, 0.06), rgba(246, 135, 18, 0.06));
+    border-color: rgba(246, 135, 18, 0.3);
+  }
+  
+  .howtojoin__step-card--last:hover {
+    border-color: var(--orange);
+    box-shadow: 0 6px 20px rgba(246, 135, 18, 0.15);
+  }
+  
+  /* Step icon */
+  .howtojoin__step-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 13px;
+    background: linear-gradient(135deg, var(--orange), var(--orange-lite, #ffa03a));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 14px rgba(246, 135, 18, 0.3);
+  }
+  
+  .howtojoin__step-icon i {
+    font-size: 1.1rem;
+    color: var(--white);
+  }
+  
+  /* Step body */
+  .howtojoin__step-body {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .howtojoin__step-tag {
+    display: inline-flex;
+    align-self: flex-start;
+    background: rgba(44, 56, 146, 0.08);
+    color: var(--navy);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 100px;
+  }
+  
+  .howtojoin__step-body h3 {
+    font-size: 1rem;
+    font-weight: 900;
+    color: var(--navy-dark);
+    margin: 0;
+    line-height: 1.3;
+  }
+  
+  .howtojoin__step-body p {
+    font-size: 0.85rem;
+    color: #718096;
+    line-height: 1.65;
+    margin: 0;
+  }
+  
+  /* =============================================
+     CTA
+     ============================================= */
+  
+  .howtojoin__cta-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 0 16px;
+    box-sizing: border-box;
+  }
+  
+  .howtojoin__cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(135deg, var(--orange) 0%, var(--orange-lite, #ffa03a) 100%);
+    color: var(--white);
+    font-family: var(--font);
+    font-size: clamp(0.875rem, 2vw, 0.95rem);
+    font-weight: 800;
+    text-decoration: none;
+    padding: clamp(14px, 3vw, 16px) clamp(28px, 5vw, 40px);
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(246, 135, 18, 0.45), 0 0 0 1px rgba(255,255,255,0.1) inset;
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+    letter-spacing: 0.02em;
+    min-height: 50px;
+    box-sizing: border-box;
+    width: 100%;
+  }
+  
+  .howtojoin__cta:hover {
+    background: linear-gradient(135deg, var(--orange-lite, #ffa03a) 0%, var(--orange) 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px rgba(246, 135, 18, 0.5), 0 0 0 1px rgba(255,255,255,0.15) inset;
+  }
+  
+  .howtojoin__cta:active { transform: translateY(0); }
+  
+  /* =============================================
+     ANIMATIONS
+     ============================================= */
+  
+  @keyframes bounceDown {
+    0%, 100% { transform: translateY(0); }
+    50%       { transform: translateY(5px); }
+  }
+  
+  /* =============================================
+     RESPONSIVE — TABLET ≤768px
+     ============================================= */
+  
+  @media (max-width: 768px) {
+    .howtojoin__cta-wrap {
+      max-width: 100%;
+      padding: 0 8px;
+    }
+  
+    .howtojoin__cta {
+      font-size: 0.9rem;
+      padding: 15px 28px;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .howtojoin__cta-wrap {
+      padding: 0;
+    }
+  }
+  
+  /* =============================================
+     RESPONSIVE — MOBILE ≤480px
+     ============================================= */
+  
+  @media (max-width: 480px) {
+    .howtojoin {
+      padding: 56px 0;
+    }
+  
+    .howtojoin__container {
+      width: 92%;
+      gap: 36px;
+    }
+  
+    .howtojoin__title {
+      font-size: 1.7rem;
+    }
+  
+    .howtojoin__step-card {
+      flex-direction: column;
+      gap: 12px;
+      padding: 18px 16px;
+    }
+  
+    .howtojoin__cta-wrap {
+      max-width: 100%;
+    }
+  
+    .howtojoin__cta {
+      width: 100%;
+      justify-content: center;
+      font-size: 0.9rem;
+      padding: 16px 24px;
+      min-height: 52px;
+      border-radius: 14px;
+    }
+  }
+  
+  @media (max-width: 360px) {
+    .howtojoin__cta { font-size: 0.85rem; padding: 14px 20px; }
+  }

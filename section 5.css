@@ -1,0 +1,321 @@
+/* =============================================
+   SECTION 5 — WHO IS THE RIGHT FIT (no image)
+   ============================================= */
+
+   .whofit {
+    font-family: var(--font);
+    background: var(--off-white, #f7f8ff);
+    padding: 80px 0;
+    overflow: hidden;
+  }
+  
+  /* =============================================
+     CONTAINER
+     ============================================= */
+  
+  .whofit__container {
+    max-width: 1160px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  
+  /* =============================================
+     HEADER
+     ============================================= */
+  
+  .whofit__header {
+    text-align: center;
+  }
+  
+  .whofit__label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(44, 56, 146, 0.08);
+    border: 1.5px solid rgba(44, 56, 146, 0.18);
+    color: var(--navy);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    padding: 5px 13px;
+    border-radius: 100px;
+    margin-bottom: 16px;
+  }
+  
+  .whofit__label i { font-size: 0.78rem; }
+  
+  .whofit__title {
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+    font-weight: 900;
+    color: var(--navy-dark);
+    line-height: 1.2;
+    margin: 0 0 10px;
+  }
+  
+  .whofit__title span { color: var(--orange); }
+  
+  .whofit__intro {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--muted, #a0aec0);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin: 0;
+  }
+  
+  /* =============================================
+     GRID
+     ============================================= */
+  
+  .whofit__grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+  }
+  
+  /* =============================================
+     CARD
+     ============================================= */
+  
+  .whofit__card {
+    background: var(--white);
+    border: 1.5px solid #e8eaf6;
+    border-radius: 18px;
+    padding: 22px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+    position: relative;
+    transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .whofit__card:hover {
+    border-color: var(--orange);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(246, 135, 18, 0.1);
+  }
+  
+  /* Plus point card */
+  .whofit__card--plus {
+    border-color: rgba(246, 135, 18, 0.35);
+    background: rgba(246, 135, 18, 0.04);
+  }
+  
+  .whofit__card--plus:hover {
+    border-color: var(--orange);
+    background: rgba(246, 135, 18, 0.08);
+  }
+  
+  /* Plus badge */
+  .whofit__plus-badge {
+    position: absolute;
+    top: -10px;
+    right: 12px;
+    background: var(--orange);
+    color: var(--white);
+    font-family: var(--font);
+    font-size: 0.65rem;
+    font-weight: 800;
+    padding: 3px 10px;
+    border-radius: 100px;
+    letter-spacing: 0.04em;
+    box-shadow: 0 3px 10px rgba(246, 135, 18, 0.35);
+  }
+  
+  /* Icon */
+  .whofit__card-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--navy), var(--navy-dark));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 6px 16px rgba(44, 56, 146, 0.2);
+  }
+  
+  .whofit__card-icon i {
+    font-size: 1.2rem;
+    color: var(--orange);
+  }
+  
+  /* Body */
+  .whofit__card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .whofit__card-body strong {
+    font-size: 0.88rem;
+    font-weight: 800;
+    color: var(--navy-dark);
+  }
+  
+  .whofit__card-body span {
+    font-size: 0.78rem;
+    color: #718096;
+    line-height: 1.5;
+  }
+  
+  /* =============================================
+     CATEGORY TAGS
+     ============================================= */
+  
+  .whofit__cats {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .whofit__cats-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--muted, #a0aec0);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin: 0;
+  }
+  
+  .whofit__cats-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .whofit__cats-wrap span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--white);
+    border: 1.5px solid #e8eaf6;
+    color: var(--navy-dark);
+    font-size: 0.82rem;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 100px;
+    transition: background 0.2s, border-color 0.2s, color 0.2s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+  
+  .whofit__cats-wrap span i {
+    color: var(--orange);
+    font-size: 0.78rem;
+  }
+  
+  .whofit__cats-wrap span:hover {
+    background: var(--navy-dark);
+    border-color: var(--navy-dark);
+    color: var(--white);
+  }
+  
+  .whofit__cats-wrap span:hover i {
+    color: var(--orange);
+  }
+  
+  /* =============================================
+     BOTTOM QUOTE
+     ============================================= */
+  
+  .whofit__quote {
+    background: var(--navy-dark);
+    border-radius: 16px;
+    padding: 22px 28px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 8px 28px rgba(44, 56, 146, 0.18);
+  }
+  
+  .whofit__quote i {
+    color: var(--orange);
+    font-size: 1.6rem;
+    flex-shrink: 0;
+  }
+  
+  .whofit__quote p {
+    font-size: 0.95rem;
+    color: rgba(255,255,255,0.8);
+    font-style: italic;
+    font-weight: 500;
+    line-height: 1.6;
+    margin: 0;
+  }
+  
+  .whofit__quote strong {
+    color: var(--orange);
+    font-style: normal;
+    font-weight: 800;
+  }
+  
+  /* =============================================
+     RESPONSIVE — TABLET ≤900px
+     ============================================= */
+  
+  @media (max-width: 900px) {
+    .whofit__grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  /* =============================================
+     RESPONSIVE — MOBILE ≤600px
+     ============================================= */
+  
+  @media (max-width: 600px) {
+    .whofit__grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .whofit__container {
+      width: 92%;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .whofit {
+      padding: 56px 0;
+    }
+
+    .whofit__container {
+      width: 92%;
+      gap: 32px;
+    }
+
+    .whofit__title {
+      font-size: 1.7rem;
+    }
+  
+    .whofit__quote {
+      padding: 18px 20px;
+      gap: 12px;
+    }
+  
+    .whofit__quote i {
+      font-size: 1.2rem;
+    }
+  
+    .whofit__quote p {
+      font-size: 0.85rem;
+    }
+  }
+  
+  @media (max-width: 360px) {
+    .whofit__title {
+      font-size: 1.55rem;
+    }
+    .whofit__quote {
+      padding: 16px 18px;
+    }
+  }

@@ -1,0 +1,280 @@
+/* =============================================
+   SECTION 8 — FINAL CTA
+   ============================================= */
+
+   .finalcta {
+    font-family: var(--font);
+    background: linear-gradient(180deg, #1a2352 0%, var(--navy-dark, #1e296a) 50%, #151d4a 100%);
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+  }
+  
+  /* =============================================
+     BACKGROUND SHAPES
+     ============================================= */
+  
+  .finalcta__bg-shapes {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+  }
+  
+  .finalcta__shape {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(90px);
+  }
+  
+  .finalcta__shape--1 {
+    width: 500px;
+    height: 500px;
+    background: rgba(246, 135, 18, 0.18);
+    top: -160px;
+    right: -100px;
+  }
+  
+  .finalcta__shape--2 {
+    width: 400px;
+    height: 400px;
+    background: rgba(61, 77, 181, 0.35);
+    bottom: -120px;
+    left: -80px;
+  }
+  
+  /* Dot pattern overlay */
+  .finalcta::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,0.05) 1.5px, transparent 1.5px);
+    background-size: 28px 28px;
+    pointer-events: none;
+    z-index: 0;
+  }
+  
+  /* =============================================
+     CONTAINER
+     ============================================= */
+  
+  .finalcta__container {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+  
+  /* =============================================
+     ICON TOP
+     ============================================= */
+  
+  .finalcta__icon-wrap {
+    width: 68px;
+    height: 68px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, var(--orange), var(--orange-lite, #ffa03a));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 28px rgba(246, 135, 18, 0.45);
+    animation: floatCard 3.5s ease-in-out infinite;
+  }
+  
+  .finalcta__icon-wrap i {
+    font-size: 1.7rem;
+    color: var(--white);
+  }
+  
+  /* =============================================
+     TITLE
+     ============================================= */
+  
+  .finalcta__title {
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.3;
+    margin: 0;
+    letter-spacing: -0.02em;
+  }
+  
+  .finalcta__title span {
+    color: var(--orange);
+    text-shadow: 0 0 24px rgba(246, 135, 18, 0.2);
+  }
+  
+  /* =============================================
+     DESC
+     ============================================= */
+  
+  .finalcta__desc {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.8;
+    max-width: 520px;
+    margin: 0;
+  }
+  
+  .finalcta__desc em {
+    color: var(--orange-lite, #ffa03a);
+    font-style: normal;
+    font-weight: 700;
+  }
+  
+  /* =============================================
+     PILLS
+     ============================================= */
+  
+  .finalcta__pills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .finalcta__pills span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(255,255,255,0.08);
+    border: 1.5px solid rgba(255,255,255,0.15);
+    color: rgba(255,255,255,0.88);
+    font-size: 0.82rem;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 100px;
+    transition: background 0.2s, border-color 0.2s, box-shadow 0.2s;
+  }
+  
+  .finalcta__pills span:hover {
+    background: rgba(246, 135, 18, 0.15);
+    border-color: rgba(246, 135, 18, 0.4);
+    box-shadow: 0 4px 12px rgba(246, 135, 18, 0.15);
+  }
+  
+  .finalcta__pills span i {
+    color: var(--orange);
+    font-size: 0.78rem;
+  }
+  
+  /* =============================================
+     CTA BUTTON
+     ============================================= */
+  
+  .finalcta__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(135deg, var(--orange) 0%, var(--orange-lite, #ffa03a) 100%);
+    color: var(--white);
+    font-family: var(--font);
+    font-size: clamp(0.9rem, 2vw, 1rem);
+    font-weight: 800;
+    text-decoration: none;
+    padding: clamp(16px, 3vw, 20px) clamp(32px, 5vw, 44px);
+    border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(246, 135, 18, 0.5), 0 0 0 1px rgba(255,255,255,0.1) inset;
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+    letter-spacing: 0.02em;
+    margin-top: 12px;
+    min-height: 54px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 380px;
+  }
+  
+  .finalcta__btn:hover {
+    background: linear-gradient(135deg, var(--orange-lite, #ffa03a) 0%, var(--orange) 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 14px 36px rgba(246, 135, 18, 0.6), 0 0 0 1px rgba(255,255,255,0.15) inset;
+  }
+  
+  .finalcta__btn:active {
+    transform: translateY(0);
+  }
+  
+  /* =============================================
+     RESPONSIVE — TABLET ≤768px
+     ============================================= */
+  
+  @media (max-width: 768px) {
+    .finalcta__btn {
+      max-width: 100%;
+      font-size: 0.95rem;
+      padding: 18px 32px;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .finalcta__btn {
+      font-size: 0.92rem;
+      padding: 17px 28px;
+    }
+  }
+  
+  /* =============================================
+     RESPONSIVE — MOBILE ≤480px
+     ============================================= */
+  
+  @media (max-width: 480px) {
+    .finalcta {
+      padding: 64px 0 72px;
+    }
+  
+    .finalcta__container {
+      width: 92%;
+      gap: 22px;
+    }
+  
+    .finalcta__icon-wrap {
+      width: 56px;
+      height: 56px;
+    }
+  
+    .finalcta__icon-wrap i {
+      font-size: 1.4rem;
+    }
+  
+    .finalcta__title {
+      font-size: 1.65rem;
+      line-height: 1.35;
+    }
+  
+    .finalcta__desc {
+      font-size: 0.95rem;
+      line-height: 1.75;
+    }
+  
+    .finalcta__pills {
+      gap: 8px;
+    }
+  
+    .finalcta__pills span {
+      font-size: 0.78rem;
+      padding: 6px 12px;
+    }
+  
+    .finalcta__btn {
+      width: 100%;
+      max-width: none;
+      justify-content: center;
+      font-size: 0.9rem;
+      padding: 16px 24px;
+      min-height: 52px;
+      margin-top: 8px;
+    }
+  }
+  
+  @media (max-width: 360px) {
+    .finalcta__title { font-size: 1.5rem; }
+    .finalcta__pills span { font-size: 0.74rem; padding: 6px 10px; }
+    .finalcta__btn { font-size: 0.85rem; padding: 14px 20px; }
+  }

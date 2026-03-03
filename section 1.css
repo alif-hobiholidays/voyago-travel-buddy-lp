@@ -1,0 +1,465 @@
+/* =============================================
+   SECTION 1 — HERO
+   Theme: #2c3892 (navy) | #f68712 (orange)
+   Font: Nunito
+   ============================================= */
+
+   @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+   :root {
+     --navy:        #2c3892;
+     --navy-dark:   #1e296a;
+     --navy-mid:    #344099;
+     --orange:      #f68712;
+     --orange-lite: #ffa03a;
+     --white:       #ffffff;
+     --off-white:   #f7f8ff;
+     --muted:       #a0aec0;
+     --font:        'Nunito', sans-serif;
+   }
+   
+   /* =============================================
+      SECTION BASE
+      ============================================= */
+   
+   .hero {
+     font-family: var(--font);
+     background: linear-gradient(180deg, var(--navy-dark) 0%, #1a2352 50%, var(--navy-dark) 100%);
+     position: relative;
+     overflow: hidden;
+     padding-bottom: 80px;
+   }
+   
+   .hero__dots {
+     position: absolute;
+     inset: 0;
+     background-image: radial-gradient(rgba(255,255,255,0.06) 1.5px, transparent 1.5px);
+     background-size: 24px 24px;
+     pointer-events: none;
+     z-index: 0;
+   }
+   
+   /* =============================================
+      TOP BAR
+      ============================================= */
+   
+   .hero__topbar {
+     position: relative;
+     z-index: 2;
+     background: linear-gradient(90deg, #e67a0f 0%, var(--orange) 50%, var(--orange-lite) 100%);
+     padding: 12px 20px;
+     text-align: center;
+     box-shadow: 0 2px 12px rgba(246, 135, 18, 0.25);
+   }
+   
+   .hero__topbar-inner {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     flex-wrap: wrap;
+     gap: 8px;
+     color: var(--white);
+     font-size: 0.875rem;
+     font-weight: 600;
+     max-width: 640px;
+     margin: 0 auto;
+   }
+   
+   .hero__topbar-inner i    { font-size: 0.9rem; }
+   .hero__topbar-inner strong { font-weight: 800; }
+   
+   /* =============================================
+      CONTAINER
+      ============================================= */
+   
+   .hero__container {
+     position: relative;
+     z-index: 1;
+     max-width: 1160px;
+     width: 90%;
+     margin: 0 auto;
+     padding-top: 72px;
+     padding-bottom: 20px;
+     display: grid;
+     grid-template-columns: 1.1fr 0.9fr;
+     gap: 60px;
+     align-items: center;
+   }
+   
+   /* =============================================
+      LEFT
+      ============================================= */
+   
+   .hero__badge {
+     display: inline-flex;
+     align-items: center;
+     gap: 7px;
+     background: rgba(246,135,18,0.18);
+     border: 1.5px solid rgba(246,135,18,0.5);
+     color: var(--orange-lite);
+     font-size: 0.75rem;
+     font-weight: 700;
+     letter-spacing: 0.08em;
+     text-transform: uppercase;
+     padding: 6px 14px;
+     border-radius: 100px;
+     margin-bottom: 20px;
+   }
+   
+   .hero__badge i { font-size: 0.82rem; }
+   
+   .hero__title {
+     font-size: clamp(2rem, 3.8vw, 3rem);
+     font-weight: 900;
+     color: var(--white);
+     line-height: 1.2;
+     margin: 0 0 20px;
+     letter-spacing: -0.02em;
+   }
+   
+   .hero__title span { color: var(--orange); }
+   
+   .hero__lead {
+     font-size: 1.05rem;
+     color: rgba(255,255,255,0.9);
+     font-weight: 600;
+     line-height: 1.65;
+     margin: 0 0 14px;
+   }
+   
+   .hero__lead em {
+     color: var(--orange-lite);
+     font-style: normal;
+   }
+   
+   .hero__sub {
+     font-size: 0.9rem;
+     color: rgba(255,255,255,0.6);
+     line-height: 1.8;
+     margin: 0 0 26px;
+   }
+   
+   .hero__pills {
+     display: flex;
+     flex-wrap: wrap;
+     gap: 10px;
+     margin-bottom: 32px;
+   }
+   
+   .hero__pills span {
+     display: inline-flex;
+     align-items: center;
+     gap: 6px;
+     background: rgba(255,255,255,0.07);
+     border: 1.5px solid rgba(255,255,255,0.14);
+     color: rgba(255,255,255,0.88);
+     font-size: 0.83rem;
+     font-weight: 700;
+     padding: 8px 16px;
+     border-radius: 100px;
+     transition: background 0.2s, border-color 0.2s;
+   }
+   
+   .hero__pills span i {
+     color: var(--orange);
+     font-size: 0.8rem;
+   }
+   
+   .hero__pills span:hover {
+     background: rgba(246,135,18,0.15);
+     border-color: rgba(246,135,18,0.45);
+   }
+   
+   .hero__cta {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+     background: linear-gradient(135deg, var(--orange) 0%, var(--orange-lite) 100%);
+     color: var(--white);
+     font-family: var(--font);
+     font-size: clamp(0.875rem, 2vw, 0.95rem);
+     font-weight: 800;
+     text-decoration: none;
+     padding: clamp(14px, 3vw, 18px) clamp(24px, 4vw, 32px);
+     border-radius: 14px;
+     box-shadow: 0 8px 24px rgba(246,135,18,0.45);
+     transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+     letter-spacing: 0.02em;
+     min-height: 50px;
+     box-sizing: border-box;
+     white-space: normal;
+     text-align: center;
+   }
+   
+   .hero__cta:hover {
+     background: linear-gradient(135deg, var(--orange-lite) 0%, var(--orange) 100%);
+     transform: translateY(-3px);
+     box-shadow: 0 12px 32px rgba(246,135,18,0.5);
+   }
+   
+   .hero__cta:active { transform: translateY(0); }
+   
+   /* =============================================
+      RIGHT — LOGO SCENE
+      ============================================= */
+   
+   .hero__right {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+   }
+   
+   .hero__logo-scene {
+     position: relative;
+     width: 380px;
+     height: 380px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+   }
+   
+   /* Rotating rings */
+   .hero__ring {
+     position: absolute;
+     border-radius: 50%;
+     pointer-events: none;
+   }
+   
+   .hero__ring--1 {
+     width: 360px;
+     height: 360px;
+     border: 1.5px dashed rgba(255,255,255,0.08);
+     animation: spinRing 24s linear infinite;
+   }
+   
+   .hero__ring--2 {
+     width: 285px;
+     height: 285px;
+     border: 1.5px dashed rgba(246,135,18,0.25);
+     animation: spinRing 16s linear infinite reverse;
+   }
+   
+   .hero__ring--3 {
+     width: 210px;
+     height: 210px;
+     border: 1px dashed rgba(255,255,255,0.06);
+     animation: spinRing 10s linear infinite;
+   }
+   
+   /* =============================================
+      LOGO CARD — putih agar logo terbaca jelas
+      ============================================= */
+   
+   .hero__logo-box {
+     position: relative;
+     z-index: 2;
+     width: 180px;
+     height: 180px;
+     background: var(--white);
+     border-radius: 36px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     padding: 24px;
+     box-sizing: border-box;
+     box-shadow:
+       0 0 0 6px rgba(255,255,255,0.08),
+       0 0 0 12px rgba(255,255,255,0.04),
+       0 24px 60px rgba(0,0,0,0.35),
+       0 0 40px rgba(246,135,18,0.15);
+     animation: floatLogo 4s ease-in-out infinite;
+   }
+   
+   /* Subtle orange corner accent */
+   .hero__logo-box::before {
+     content: '';
+     position: absolute;
+     inset: 0;
+     border-radius: 36px;
+     border: 2px solid transparent;
+     background: linear-gradient(135deg, rgba(246,135,18,0.4), transparent 50%) border-box;
+     -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+     -webkit-mask-composite: destination-out;
+     mask-composite: exclude;
+     pointer-events: none;
+   }
+   
+   .hero__logo {
+     width: 100%;
+     height: auto;
+     object-fit: contain;
+   }
+   
+   /* =============================================
+      FLOATING TAGS
+      ============================================= */
+   
+   .hero__ftag {
+     position: absolute;
+     z-index: 3;
+     display: inline-flex;
+     align-items: center;
+     gap: 7px;
+     background: rgba(255,255,255,0.1);
+     backdrop-filter: blur(12px);
+     -webkit-backdrop-filter: blur(12px);
+     border: 1px solid rgba(255,255,255,0.2);
+     color: var(--white);
+     font-family: var(--font);
+     font-size: 0.78rem;
+     font-weight: 700;
+     padding: 8px 16px;
+     border-radius: 100px;
+     white-space: nowrap;
+     box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+   }
+   
+   .hero__ftag i {
+     color: var(--orange);
+     font-size: 0.8rem;
+   }
+   
+   .hero__ftag--1 {
+     top: 36px;
+     left: 0px;
+     animation: floatTag 3.5s ease-in-out infinite 0s;
+   }
+   
+   .hero__ftag--2 {
+     top: 36px;
+     right: 0px;
+     animation: floatTag 3.5s ease-in-out infinite 1.2s;
+   }
+   
+   .hero__ftag--3 {
+     bottom: 36px;
+     left: 50%;
+     transform: translateX(-50%);
+     animation: floatTagCenter 3.5s ease-in-out infinite 0.6s;
+   }
+   
+   /* =============================================
+      ANIMATIONS
+      ============================================= */
+   
+   @keyframes floatLogo {
+     0%, 100% { transform: translateY(0); }
+     50%       { transform: translateY(-12px); }
+   }
+   
+   @keyframes floatTag {
+     0%, 100% { transform: translateY(0); }
+     50%       { transform: translateY(-7px); }
+   }
+   
+   @keyframes floatTagCenter {
+     0%, 100% { transform: translateX(-50%) translateY(0); }
+     50%       { transform: translateX(-50%) translateY(-7px); }
+   }
+   
+   @keyframes spinRing {
+     from { transform: rotate(0deg); }
+     to   { transform: rotate(360deg); }
+   }
+   
+   @keyframes floatCard {
+     0%, 100% { transform: translateY(0); }
+     50%       { transform: translateY(-8px); }
+   }
+   
+   /* =============================================
+      RESPONSIVE — TABLET ≤900px
+      ============================================= */
+   
+   @media (max-width: 900px) {
+     .hero__container {
+       grid-template-columns: 1fr;
+       gap: 48px;
+       padding-top: 48px;
+       text-align: center;
+     }
+   
+     .hero__badge  { margin: 0 auto 20px; }
+     .hero__pills  { justify-content: center; }
+   
+     .hero__cta {
+       width: 100%;
+       max-width: 360px;
+       margin: 0 auto;
+     }
+   
+     .hero__right { order: -1; }
+   
+     .hero__logo-scene { width: 300px; height: 300px; }
+     .hero__logo-box   { width: 150px; height: 150px; border-radius: 28px; padding: 20px; }
+   
+     .hero__ring--1 { width: 285px; height: 285px; }
+     .hero__ring--2 { width: 225px; height: 225px; }
+     .hero__ring--3 { width: 165px; height: 165px; }
+   
+     .hero__ftag--1 { left: 4px; top: 28px; }
+     .hero__ftag--2 { right: 4px; top: 28px; }
+     .hero__ftag--3 { bottom: 28px; }
+   }
+   
+   /* =============================================
+      RESPONSIVE — MOBILE ≤480px
+      ============================================= */
+   
+   @media (max-width: 480px) {
+     .hero__topbar-inner { font-size: 0.8rem; }
+
+     .hero__container {
+       width: 92%;
+       padding-top: 32px;
+       gap: 36px;
+     }
+
+     .hero__title { font-size: 1.85rem; }
+
+     .hero__pills {
+       gap: 8px;
+       margin-bottom: 26px;
+     }
+     .hero__pills span {
+       font-size: 0.78rem;
+       padding: 6px 12px;
+     }
+     .hero__pills span i {
+       font-size: 0.75rem;
+     }
+
+     .hero__cta {
+       width: 100%;
+       max-width: none;
+       font-size: 0.9rem;
+       padding: 16px 20px;
+       min-height: 52px;
+       gap: 8px;
+     }
+
+     .hero__logo-scene { width: 260px; height: 260px; }
+     .hero__logo-box   { width: 130px; height: 130px; border-radius: 24px; padding: 18px; }
+   
+     .hero__ring--1 { width: 248px; height: 248px; }
+     .hero__ring--2 { width: 194px; height: 194px; }
+     .hero__ring--3 { width: 142px; height: 142px; }
+   
+     .hero__ftag { font-size: 0.72rem; padding: 6px 12px; }
+     .hero__ftag--1 { left: 0; top: 20px; }
+     .hero__ftag--2 { right: 0; top: 20px; }
+     .hero__ftag--3 { bottom: 20px; }
+   }
+
+   @media (max-width: 360px) {
+     .hero__pills span {
+       font-size: 0.74rem;
+       padding: 6px 10px;
+     }
+     .hero__cta {
+       font-size: 0.85rem;
+       padding: 14px 16px;
+       min-height: 50px;
+     }
+   }

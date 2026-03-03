@@ -1,0 +1,285 @@
+/* =============================================
+   SECTION 4 — WHY JOIN
+   ============================================= */
+
+   .why {
+    font-family: var(--font);
+    background: var(--navy-dark, #1e296a);
+    padding: 80px 0;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  /* subtle dot pattern */
+  .why::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,0.05) 1.5px, transparent 1.5px);
+    background-size: 28px 28px;
+    pointer-events: none;
+  }
+  
+  /* =============================================
+     CONTAINER
+     ============================================= */
+  
+  .why__container {
+    position: relative;
+    z-index: 1;
+    max-width: 1160px;
+    width: 90%;
+    margin: 0 auto;
+  }
+  
+  /* =============================================
+     HEADER
+     ============================================= */
+  
+  .why__header {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+  
+  .why__label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(246, 135, 18, 0.15);
+    border: 1.5px solid rgba(246, 135, 18, 0.35);
+    color: var(--orange-lite, #ffa03a);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    padding: 5px 13px;
+    border-radius: 100px;
+    margin-bottom: 16px;
+  }
+  
+  .why__label i { font-size: 0.78rem; }
+  
+  .why__title {
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.2;
+    margin: 0;
+  }
+  
+  .why__title span {
+    color: var(--orange);
+  }
+  
+  /* =============================================
+     GRID
+     ============================================= */
+  
+  .why__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto;
+    gap: 20px;
+  }
+  
+  /* Card 5 spans full width at bottom */
+  .why__card--wide {
+    grid-column: 1 / -1;
+  }
+  
+  /* =============================================
+     CARD
+     ============================================= */
+  
+  .why__card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1.5px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.25s, border-color 0.25s, transform 0.25s;
+  }
+  
+  .why__card:hover {
+    background: rgba(255, 255, 255, 0.09);
+    border-color: rgba(246, 135, 18, 0.4);
+    transform: translateY(-4px);
+  }
+  
+  /* Featured card (card 1) — accent bg */
+  .why__card--featured {
+    background: rgba(246, 135, 18, 0.12);
+    border-color: rgba(246, 135, 18, 0.35);
+  }
+  
+  .why__card--featured:hover {
+    background: rgba(246, 135, 18, 0.18);
+    border-color: var(--orange);
+  }
+  
+  /* Wide card layout — horizontal on desktop */
+  .why__card--wide {
+    flex-direction: row;
+    align-items: center;
+    gap: 28px;
+    padding: 28px 32px;
+  }
+  
+  .why__card--wide .why__card-icon {
+    flex-shrink: 0;
+  }
+  
+  .why__card--wide h3 {
+    margin-bottom: 4px;
+  }
+  
+  .why__card--wide > div:last-child {
+    margin-top: auto;
+  }
+  
+  /* Card number */
+  .why__card-num {
+    font-size: 0.7rem;
+    font-weight: 900;
+    color: rgba(255,255,255,0.2);
+    letter-spacing: 0.1em;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+  }
+  
+  /* Card icon */
+  .why__card-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: rgba(246, 135, 18, 0.15);
+    border: 1.5px solid rgba(246, 135, 18, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  
+  .why__card-icon i {
+    font-size: 1.3rem;
+    color: var(--orange);
+  }
+  
+  /* Card heading */
+  .why__card h3 {
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: var(--white);
+    line-height: 1.35;
+    margin: 0;
+    padding-right: 24px;
+  }
+  
+  /* Card text */
+  .why__card p {
+    font-size: 0.83rem;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.65;
+    margin: 0;
+    flex-grow: 1;
+  }
+  
+  /* Wide card content wrap */
+  .why__card--wide .why__card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+  }
+  
+  /* Tags inside card 5 */
+  .why__card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+  }
+  
+  .why__card-tags span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: rgba(246, 135, 18, 0.12);
+    border: 1px solid rgba(246, 135, 18, 0.3);
+    color: var(--orange-lite, #ffa03a);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 100px;
+  }
+  
+  .why__card-tags span i {
+    font-size: 0.65rem;
+  }
+  
+  /* =============================================
+     RESPONSIVE — TABLET ≤900px
+     ============================================= */
+  
+  @media (max-width: 900px) {
+    .why__grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why__card--wide {
+      grid-column: 1 / -1;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .why__container {
+      width: 94%;
+    }
+    .why__card {
+      padding: 24px 20px;
+    }
+  }
+  
+  /* =============================================
+     RESPONSIVE — MOBILE ≤480px
+     ============================================= */
+  
+  @media (max-width: 480px) {
+    .why {
+      padding: 56px 0;
+    }
+  
+    .why__container {
+      width: 92%;
+    }
+  
+    .why__grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .why__card--wide {
+      grid-column: 1;
+    }
+  
+    .why__card {
+      padding: 22px 20px;
+    }
+  
+    .why__card h3 {
+      font-size: 0.9rem;
+    }
+  }
+  
+  @media (max-width: 360px) {
+    .why__card {
+      padding: 20px 16px;
+    }
+  }
